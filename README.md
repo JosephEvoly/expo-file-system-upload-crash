@@ -29,7 +29,7 @@ In the app, tap one of the two buttons marked "crashes":
 
 **Actual:** the app quits at once, with no JS error. It happens on the first background upload of each launch: relaunch the app to try the other button.
 
-The same uploads with a foreground session (the two buttons marked "works") succeed. `expo-file-system` 58.0.14 (the version that `expo` 58.0.26 asks for) does not have the call described below.
+The same uploads with a foreground session (the two buttons marked "works") succeed. With `expo-file-system` 58.0.14 (the version that `expo` 58.0.26 asks for) and nothing else changed (`npm install --save-exact expo-file-system@58.0.14`), both background uploads succeed.
 
 Reproduced with this app on an iPhone 17 simulator (iOS 27.0, Debug build), and in the Release build of a production app on iOS 26.5.
 
